@@ -1,0 +1,245 @@
+[
+  {
+    "document_sha256": "2347d6861185b25316b0808387a836742e9bbafccd6e3d1de96d575caa384166",
+    "document_name": "pima-sick-leave.pdf",
+    "page": 1,
+    "answer": "The sick-leave table covers full-time faculty, adjunct faculty, temporary employees, work-study employees, staff, and administrators.",
+    "quote": "Employee Type\nContract Type\nSick Leave Accrual \nin hours\nLeave Accrual Type\nMaximum \nAccumulation\nFull-time Faculty\n9 Mo.169 days\n80\nOne-time\n1440\nFull-time Faculty\n12 Mo. 221 days\n104\nOne-time\n1440\nFull-time Faculty\nOther\nprorated\nAs credited\n1440\nAdjunct Faculty\nVaries\n40 \nLump sum on 30th \nday of employment \nand annually each \nJuly thereafter\n40\nTemporary\nVaries\n40\nLump sum on 30th \nday of employment \nand annually each \nJuly thereafter\n40\nWork Study\nPart Time\n40\nLump sum on 30th \nday of employment \nand annually each \nJuly thereafter\n40\nStaff\nFull-time\n4.0\nPer pay period\n1440\nStaff \n< 40 Hrs\nprorated\nPer pay period\n1440\nAdministrators\nFull-Time\n4.0\nPer pay period\n1440",
+    "aliases": [
+      "employee type",
+      "employee types",
+      "types of employees",
+      "staff categories",
+      "who is covered by sick leave"
+    ]
+  },
+  {
+    "document_sha256": "2347d6861185b25316b0808387a836742e9bbafccd6e3d1de96d575caa384166",
+    "document_name": "pima-sick-leave.pdf",
+    "page": 1,
+    "answer": "The College provides sick leave for all employees.",
+    "quote": "The College provides sick leave for all employees.",
+    "aliases": [
+      "who gets sick leave",
+      "sick leave eligibility",
+      "eligible for sick leave"
+    ]
+  },
+  {
+    "document_sha256": "2347d6861185b25316b0808387a836742e9bbafccd6e3d1de96d575caa384166",
+    "document_name": "pima-sick-leave.pdf",
+    "page": 1,
+    "answer": "Employees who accrue sick leave start accruing on the first day of employment.",
+    "quote": "Employees who accrue sick leave will start accruing on the \nfirst day of employment",
+    "aliases": [
+      "when do employees start accruing sick leave",
+      "when does sick leave start",
+      "start accruing sick leave",
+      "sick leave accrual start"
+    ]
+  },
+  {
+    "document_sha256": "2347d6861185b25316b0808387a836742e9bbafccd6e3d1de96d575caa384166",
+    "document_name": "pima-sick-leave.pdf",
+    "page": 1,
+    "answer": "Leave may be used once it has been earned.",
+    "quote": "Leave may be used once it has been earned.",
+    "aliases": [
+      "when can sick leave be used",
+      "use sick leave after earning",
+      "leave earned"
+    ]
+  },
+  {
+    "document_sha256": "2347d6861185b25316b0808387a836742e9bbafccd6e3d1de96d575caa384166",
+    "document_name": "pima-sick-leave.pdf",
+    "page": 1,
+    "answer": "Adjunct faculty receive a 40-hour lump sum on the 30th day of employment and each July thereafter.",
+    "quote": "Adjunct Faculty\nVaries\n40 \nLump sum on 30th \nday of employment \nand annually each \nJuly thereafter\n40",
+    "aliases": [
+      "adjunct faculty sick leave",
+      "adjunct leave accrual",
+      "adjunct 40 hours"
+    ]
+  },
+  {
+    "document_sha256": "2347d6861185b25316b0808387a836742e9bbafccd6e3d1de96d575caa384166",
+    "document_name": "pima-sick-leave.pdf",
+    "page": 1,
+    "answer": "Full-time staff accrue 4.0 hours per pay period, with a 1,440-hour maximum accumulation.",
+    "quote": "Staff\nFull-time\n4.0\nPer pay period\n1440",
+    "aliases": [
+      "full time staff sick leave",
+      "staff accrual per pay period",
+      "staff maximum accumulation"
+    ]
+  },
+  {
+    "document_sha256": "2347d6861185b25316b0808387a836742e9bbafccd6e3d1de96d575caa384166",
+    "document_name": "pima-sick-leave.pdf",
+    "page": 2,
+    "answer": "The College authorizes safe leave for qualifying situations involving domestic violence, dating violence, sexual assault, stalking, or related abuse or harassment.",
+    "quote": "Safe Leave. The College authorizes time off from work for qualifying safe leave purposes related to seeking \nsafety and recovering from domestic violence, dating violence, sexual assault, stalking, or related forms of \nabuse or harassment for the employee or the employee’s family member.",
+    "aliases": [
+      "safe leave",
+      "domestic violence leave",
+      "stalking leave"
+    ]
+  },
+  {
+    "document_sha256": "2347d6861185b25316b0808387a836742e9bbafccd6e3d1de96d575caa384166",
+    "document_name": "pima-sick-leave.pdf",
+    "page": 3,
+    "answer": "Employees should notify their supervisor as early as reasonably possible, and no later than the start of their assigned workday.",
+    "quote": "Employees are expected to notify their supervisor of their need for sick leave as early as reasonably \npossible, and no later than the start of their regularly assigned workday.",
+    "aliases": [
+      "when must employees notify a supervisor of their need for sick leave",
+      "when notify supervisor sick leave",
+      "sick leave notice deadline"
+    ]
+  },
+  {
+    "document_sha256": "2347d6861185b25316b0808387a836742e9bbafccd6e3d1de96d575caa384166",
+    "document_name": "pima-sick-leave.pdf",
+    "page": 3,
+    "answer": "Sick leave may not be used in place of annual leave.",
+    "quote": "Sick leave may not be used in place of annual leave.",
+    "aliases": [
+      "can sick leave be used in place of annual leave",
+      "sick leave instead of annual leave",
+      "sick leave used for vacation"
+    ]
+  },
+  {
+    "document_sha256": "2347d6861185b25316b0808387a836742e9bbafccd6e3d1de96d575caa384166",
+    "document_name": "pima-sick-leave.pdf",
+    "page": 3,
+    "answer": "After exhausting sick leave, an employee must use accrued annual leave, if available, for a sick-leave absence to maintain benefits eligibility.",
+    "quote": "When an employee has exhausted available sick leave, the employee must use accrued annual leave, if \navailable,  for a sick leave absence to maintain benefits eligibility.",
+    "aliases": [
+      "what if sick leave is exhausted",
+      "after sick leave runs out",
+      "annual leave after sick leave"
+    ]
+  },
+  {
+    "document_sha256": "2347d6861185b25316b0808387a836742e9bbafccd6e3d1de96d575caa384166",
+    "document_name": "pima-sick-leave.pdf",
+    "page": 4,
+    "answer": "A supervisor may request medical documentation after three or more consecutive days of absence.",
+    "quote": "The employee’s supervisor may request the employee provide medical documentation to the ESC stating the \nemployee was incapable of working and is now fit to resume work after three or more consecutive days of \nabsence.",
+    "aliases": [
+      "after how many consecutive days of absence may a supervisor request medical documentation",
+      "medical documentation sick leave",
+      "doctor note after three days"
+    ]
+  },
+  {
+    "document_sha256": "2347d6861185b25316b0808387a836742e9bbafccd6e3d1de96d575caa384166",
+    "document_name": "pima-sick-leave.pdf",
+    "page": 5,
+    "answer": "Eligible retirees with ten or more continuous years of service may receive 75% of daily pay for unused sick leave, capped at $100 per day and 100 days.",
+    "quote": "An employee who retires from the College under the provisions of either the Arizona State Retirement System, \nOptional Retirement Plan, or the Public Safety Personnel Retirement System and, upon such retirement, has \nten (10) or more continuous years of service as a regular employee with the College, shall be paid for unused \naccumulated sick leave days, in an amount equal to 75 percent of their daily rate of pay, to a maximum of $100 \nper day, for a maximum of 100 days.",
+    "aliases": [
+      "maximum sick leave pay per day for eligible retirees",
+      "retiree sick leave payout",
+      "unused sick leave retirement"
+    ]
+  },
+  {
+    "document_sha256": "c041b52ca92496c2a0cc43507011b281ac598f46a687d91d76b1be8685c627cb",
+    "document_name": "mit-license.pdf",
+    "page": 1,
+    "answer": "The MIT License permits selling copies of the software.",
+    "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and\nassociated documentation files (the \"Software\"), to deal in the Software without restriction,\nincluding without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense,\nand/or sell copies of the Software",
+    "aliases": [
+      "does the mit license permit selling copies",
+      "can i sell mit licensed software",
+      "mit license selling",
+      "license permissions"
+    ]
+  },
+  {
+    "document_sha256": "c041b52ca92496c2a0cc43507011b281ac598f46a687d91d76b1be8685c627cb",
+    "document_name": "mit-license.pdf",
+    "page": 1,
+    "answer": "The copyright notice and permission notice must be included in all copies or substantial portions of the software.",
+    "quote": "The above copyright notice and this permission notice shall be included in all copies or\nsubstantial portions of the Software.",
+    "aliases": [
+      "what notice must be included in substantial copies",
+      "mit copyright notice",
+      "license notice requirement"
+    ]
+  },
+  {
+    "document_sha256": "c041b52ca92496c2a0cc43507011b281ac598f46a687d91d76b1be8685c627cb",
+    "document_name": "mit-license.pdf",
+    "page": 1,
+    "answer": "The software is provided as is, without warranty of any kind.",
+    "quote": "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND",
+    "aliases": [
+      "does the mit license provide a warranty",
+      "mit warranty",
+      "software as is"
+    ]
+  },
+  {
+    "document_sha256": "c041b52ca92496c2a0cc43507011b281ac598f46a687d91d76b1be8685c627cb",
+    "document_name": "mit-license.pdf",
+    "page": 1,
+    "answer": "The license permits use, copying, modification, merging, publishing, distribution, sublicensing, and selling copies.",
+    "quote": "including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense,\nand/or sell copies of the Software",
+    "aliases": [
+      "what does mit license allow",
+      "mit permissions",
+      "can i modify mit software"
+    ]
+  },
+  {
+    "document_sha256": "c3de1ac73194510f521cb3a94dbca9686c65151d426c752f2bad7bafbfb40272",
+    "document_name": "mozilla-privacy-policy.pdf",
+    "page": 3,
+    "answer": "Mozilla's websites are not directed to individuals under age thirteen.",
+    "quote": "Mozilla's websites are not directed to individuals under the age of thirteen (13)",
+    "aliases": [
+      "are mozilla websites directed to children under thirteen",
+      "mozilla children policy",
+      "minimum age mozilla website"
+    ]
+  },
+  {
+    "document_sha256": "c3de1ac73194510f521cb3a94dbca9686c65151d426c752f2bad7bafbfb40272",
+    "document_name": "mozilla-privacy-policy.pdf",
+    "page": 4,
+    "answer": "Users may request access, correction, or deletion of their personally identifiable information, as permitted by law.",
+    "quote": "You may request access, correction, or deletion of your personally identifiable information or \npotentially personally identifiable information, as permitted by law.",
+    "aliases": [
+      "can users request deletion of their personally identifiable information",
+      "request deletion personal information",
+      "correct personal data mozilla"
+    ]
+  },
+  {
+    "document_sha256": "c3de1ac73194510f521cb3a94dbca9686c65151d426c752f2bad7bafbfb40272",
+    "document_name": "mozilla-privacy-policy.pdf",
+    "page": 5,
+    "answer": "Visitors can accept or decline cookies.",
+    "quote": "You have the ability to accept or decline cookies.",
+    "aliases": [
+      "can visitors decline cookies",
+      "mozilla cookies opt out",
+      "refuse cookies"
+    ]
+  },
+  {
+    "document_sha256": "c3de1ac73194510f521cb3a94dbca9686c65151d426c752f2bad7bafbfb40272",
+    "document_name": "mozilla-privacy-policy.pdf",
+    "page": 6,
+    "answer": "Mozilla may change its Privacy Policy from time to time.",
+    "quote": "Mozilla may change \nits Privacy Policy from time to time.",
+    "aliases": [
+      "can mozilla change privacy policy",
+      "privacy policy changes"
+    ]
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "summary": {
+    "semantic_recall_at_5": 90.0,
+    "lexical_recall_at_5": 100.0,
+    "hybrid_recall_at_5": 90.0,
+    "mean_query_latency_seconds": 0.037
+  },
+  "cases": [
+    {
+      "id": 1,
+      "positions": {
+        "semantic": 1,
+        "lexical": 1,
+        "hybrid": 1
+      },
+      "latency_seconds": 0.31
+    },
+    {
+      "id": 2,
+      "positions": {
+        "semantic": 1,
+        "lexical": 1,
+        "hybrid": 1
+      },
+      "latency_seconds": 0.007
+    },
+    {
+      "id": 3,
+      "positions": {
+        "semantic": 1,
+        "lexical": 2,
+        "hybrid": 1
+      },
+      "latency_seconds": 0.007
+    },
+    {
+      "id": 4,
+      "positions": {
+        "semantic": 1,
+        "lexical": 1,
+        "hybrid": 1
+      },
+      "latency_seconds": 0.007
+    },
+    {
+      "id": 5,
+      "positions": {
+        "semantic": 1,
+        "lexical": 1,
+        "hybrid": 1
+      },
+      "latency_seconds": 0.007
+    },
+    {
+      "id": 6,
+      "positions": {
+        "semantic": 1,
+        "lexical": 1,
+        "hybrid": 1
+      },
+      "latency_seconds": 0.005
+    },
+    {
+      "id": 7,
+      "positions": {
+        "semantic": 1,
+        "lexical": 1,
+        "hybrid": 1
+      },
+      "latency_seconds": 0.006
+    },
+    {
+      "id": 8,
+      "positions": {
+        "semantic": 1,
+        "lexical": 1,
+        "hybrid": 1
+      },
+      "latency_seconds": 0.005
+    },
+    {
+      "id": 9,
+      "positions": {
+        "semantic": 1,
+        "lexical": 1,
+        "hybrid": 1
+      },
+      "latency_seconds": 0.007
+    },
+    {
+      "id": 10,
+      "positions": {
+        "semantic": 11,
+        "lexical": 1,
+        "hybrid": 6
+      },
+      "latency_seconds": 0.007
+    }
+  ]
+}

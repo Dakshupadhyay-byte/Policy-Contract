@@ -9,6 +9,13 @@ def test_chunk_provenance_and_overlap():
     assert chunks[0].text.split()[-2:] == chunks[1].text.split()[:2]
 
 
+def test_token_counter_limits_parent_chunks():
+    source = " ".join(f"word{i}" for i in range(30))
+    chunks = chunk_page("document", 1, source, target=10, overlap=2, token_counter=lambda text: len(text.split()) * 2)
+    assert all(len(chunk.text.split()) <= 5 for chunk in chunks)
+    assert all(source[chunk.start:chunk.end] == chunk.text for chunk in chunks)
+
+
 def test_retrieval_and_fusion():
     chunks = chunk_page("document", 1, "Employees receive 20 days annual leave. Security training is mandatory.", 7, 1)
     ranked = lexical_rank("annual leave days", chunks)

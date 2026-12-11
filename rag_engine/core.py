@@ -9,6 +9,7 @@ import hashlib
 import math
 import re
 from collections import Counter
+from typing import Callable
 
 REFUSAL = "Not found in document."
 WORD = re.compile(r"\w+(?:[-']\w+)*", re.UNICODE)
@@ -29,7 +30,7 @@ def tokens(text: str) -> list[str]:
     return [item.lower() for item in WORD.findall(text)]
 
 
-def chunk_page(document_id: str, page: int, text: str, target: int = 500, overlap: int = 90) -> list[Chunk]:
+def chunk_page(document_id: str, page: int, text: str, target: int = 500, overlap: int = 70, token_counter: Callable[[str], int] | None = None) -> list[Chunk]:
     if target < 1 or overlap < 0 or overlap >= target:
         raise ValueError("invalid chunk configuration")
     # Character spans are taken from the original PDF text, never reconstructed.
@@ -38,6 +39,17 @@ def chunk_page(document_id: str, page: int, text: str, target: int = 500, overla
     position = 0
     while position < len(spans):
         limit = min(position + target, len(spans))
+        if token_counter is not None:
+            low, high, best = position + 1, limit, position + 1
+            while low <= high:
+                middle = (low + high) // 2
+                passage = text[spans[position][0]:spans[middle - 1][1]]
+                if token_counter(passage) <= target:
+                    best = middle
+                    low = middle + 1
+                else:
+                    high = middle - 1
+            limit = best
         if limit < len(spans):
             candidate = text[spans[position][0]:spans[limit - 1][1]]
             boundaries = [m.end() for m in SENTENCE.finditer(candidate)]

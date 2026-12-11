@@ -1,11 +1,15 @@
-# ADR 0001: Target architecture
+# ADR 0001: Local application with cloud answer generation
 
-Status: proposed; implementation is incremental.
+Status: implemented for the academic demonstration.
 
-## Context and decision
+## Context
 
-The system needs private, citation-grounded answers with reproducible evaluation. Use a modular monolith: Next.js, FastAPI, PostgreSQL for authoritative metadata and citations, Qdrant for vectors, and Redis/Celery for durable ingestion. Use local embeddings and inference. Fuse dense and lexical rankings with reciprocal rank fusion, rerank candidates, and verify every released claim against stored source text and physical page provenance.
+The project must deliver real PDF ingestion, local embeddings, inspectable hybrid retrieval, source quotations, a working frontend, and a measured 15-question evaluation within a strict deadline. The machine has 15 GiB RAM and no preinstalled LLM runtime. The user explicitly chose cloud generation and prohibited large local LLM installs.
+
+## Decision
+
+Use one FastAPI process with PyMuPDF parsing, SQLite metadata, FastEmbed ONNX local embeddings, and a persistent NumPy index per document. Use React/TypeScript/Vite for the browser. Fuse local semantic and lexical rankings with reciprocal rank fusion. Send only the top selected passages to Gemini from the backend. Validate the returned structure, quote, chunk membership, page provenance, numeric values, and important answer words before release. Keep all services bound to localhost.
 
 ## Alternatives and consequences
 
-A single database is simpler but less suited to vector search. Synchronous ingestion is simpler but difficult to retry. Cloud inference reduces hardware requirements but introduces privacy concerns. The chosen approach requires cross-store reconciliation and a smaller model profile on this machine. Automated semantic verification remains fallible and requires independent evaluation. The current implementation covers only the local lexical slice.
+PostgreSQL, Qdrant, Redis, Celery, and container orchestration would increase setup and operational cost without improving the mandatory deliverables under this deadline. A local LLM would require a large download and runtime. The selected architecture is easier to reproduce but has synchronous ingestion, no authentication, and limited semantic verification. Sensitive documents should not be uploaded because retrieved passages go to an external provider. A future production version needs authentication, durable background jobs, stronger claim entailment checks, and reviewed data retention.
